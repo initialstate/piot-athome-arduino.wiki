@@ -1,0 +1,15 @@
+## Connecting the Cactus Micro to your Smart Home
+
+- [Introduction](Home)
+- [**Part 1**: Equipment](Part-1.-Equipment)
+- [**Part 2**: Setting up the Cactus Micro](Part-2.-Setting-up-the-Cactus-Micro)
+    - [Installing the Arduino IDE and Libraries](Part-2.-Installing-the-Arduino-IDE-and-Libraries)
+    - [Reading from a Sensor](Part-2.-Reading-from-a-Sensor)
+- [**Part 3**: Connecting to the Hub](Part-3.-Connecting-to-the-Hub)
+    - [Connect to WiFi](Part-3.-Connect-to-WiFi)
+    - [Send Test Data](Part-3.-Send-Test-Data)
+    - [Send Sensor Data](Part-3.-Send-Sensor-Data)
+    - [Getting Fancy](Part-3.-Getting-Fancy)
+- [**Part 4**: Troubleshooting the Connection](Part-4.-Troubleshooting-the-Connection)
+    - [WiFi Connection](Part-4.-WiFi-Connection)
+    - [Hub Connection](Part-4.-Hub-Connection)
