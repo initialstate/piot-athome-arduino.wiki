@@ -15,7 +15,7 @@ Once such board is the [Cactus Micro](https://www.tindie.com/products/AprilBroth
 </p>
 At the size of two postage stamps and the price of $11, it's hard to believe that this little guy has 12 I/O pins, 5 of which are PWM capable, _and_ a built-in ESP8266 WiFi chip.
 
-But there's a price for being cheap - the Cactus Micro (and many boards like it) is one of those internet-connected boards incapable of handling basic TLS encryption when sending data over the web. This is definitely a problem if you want to securely stream data about your home. This is where the Raspberry Pi comes in handy as a hub that accepts data and then handles all of the encryption before sending that data over the internet.
+But there's a price for being cheap - the Cactus Micro (and many boards like it) is one of those internet-connected boards incapable of handling basic TLS encryption when sending data over the web. This is definitely a problem if you want to securely stream data about your home. This is where the Raspberry Pi comes in handy as a hub that accepts data and then handles all of the encryption before sending that data over the internet. The Cactus Micro is also much less user-friendly than the Pi!
 
 This tutorial is going to go over how to connect devices like the Cactus Micro to a hub being run on something like the Raspberry Pi.
 
