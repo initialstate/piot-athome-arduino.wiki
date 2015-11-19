@@ -2,6 +2,8 @@
 
 You really just need a Cactus Micro + whatever sensor you want to hook up. The Cactus Micro does _not_ come with pre-soldered headers, however, so you'll need access to a soldering iron! (it does include the pins)  
 
+  
+  
 
 
 - **Cactus Micro**
