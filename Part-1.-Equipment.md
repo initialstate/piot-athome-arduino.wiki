@@ -1,6 +1,7 @@
 <p><img src="https://cloud.githubusercontent.com/assets/10930201/11277306/a19d1a08-8eab-11e5-96a2-79d26919a44b.png" align="left" width="300"/>
-You really just need a Cactus Micro + whatever sensor you want to hook up. The Cactus Micro does _not_ come with pre-soldered headers, however, so you'll need access to a soldering iron! (it does include the pins)</p>
 
+You really just need a Cactus Micro + whatever sensor you want to hook up. The Cactus Micro does _not_ come with pre-soldered headers, however, so you'll need access to a soldering iron! (it does include the pins)</p>
+<div style="margin:20px"></div>
 - **Cactus Micro**
     (https://www.tindie.com/products/AprilBrother/cactus-micro-rev2-arduino-compatible-plus-esp8266/)
 - **Micro-USB to USB Cable (for programming the Cactus Micro - you can also add one on to your Cactus Micro order for $1)**
