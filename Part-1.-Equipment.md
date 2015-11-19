@@ -1,5 +1,6 @@
-<p align="center">
-<img src="https://cloud.githubusercontent.com/assets/10930201/11277306/a19d1a08-8eab-11e5-96a2-79d26919a44b.png" width="300"/>
+<p align="left">
+<img src="https://cloud.githubusercontent.com/assets/10930201/11277306/a19d1a08-8eab-11e5-96a2-79d26919a44b.png" width="300"/>You really just need a Cactus Micro + whatever sensor you want to hook up. The Cactus Micro does _not_ come with pre-soldered headers, however, so you'll need access to a soldering iron! (it does include the pins)
+
 </p>
 
 You really just need a Cactus Micro + whatever sensor you want to hook up. The Cactus Micro does _not_ come with pre-soldered headers, however, so you'll need access to a soldering iron! (it does include the pins)
