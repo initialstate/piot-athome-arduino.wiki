@@ -29,5 +29,7 @@ Also under Tools, select _Port_ and choose the “/dev/tty.usbmodem****" that ha
 > Note: If you don’t see a /tty.usbmodem**** port, your USB cable might not be the correct type. Surprisingly, some USB cables are not capable of serial communication and can only provide power. Try using a different cable.
 
 Here's a picture of the sketch window with labels in case you're not sure what I'm talking about in the next section:
+
 <img width="559" alt="arduino ide" src="https://cloud.githubusercontent.com/assets/10930201/11281678/32684322-8ec1-11e5-90e2-1963c7566103.png">
+
 [<< Part 2: Setting up the Cactus Micro](Part-2.-Setting-up-the-Cactus-Micro) - [Part 2: Reading from a Sensor >>](Part-2.-Reading-from-a-Sensor)
