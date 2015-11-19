@@ -30,4 +30,4 @@ In this step-by-step tutorial, you will:
 - learn how to connect to and stream through the hub
 - learn how to troubleshoot the ESP8266 connection
 
-  
+[Part 1: Equipment >>](Part-1.-Equipment)
