@@ -1,3 +1,5 @@
+<p align="center"><img src="https://pixabay.com/static/uploads/photo/2013/07/13/11/34/wifi-158401_640.png" width="400"></p>
+
 Checking if you can actually connect to WiFi before introducing a bunch of other tasks for the Cactus Micro to do is always a good idea. It'll also help you troubleshoot down the line since you'll know it's not the internet connection.
 
 We can communicate directly with the WiFi chip through [AT commands](https://room-15.github.io/blog/2015/03/26/esp8266-at-command-reference/) if we pull Pin 13 on the Cactus Micro high. The [CMNetworkTest.ino](https://github.com/InitialState/piot-athome-arduino/blob/master/CMNetworkTest.ino) sketch in this repository pulls the pin high and allows us to input commands to the WiFi chip and then read the output of those commands.
