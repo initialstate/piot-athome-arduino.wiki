@@ -1,8 +1,8 @@
 Sometimes cheap WiFi modules can be finicky. And can you really blame them? They're like, $5.
 
-If something isn't working and you feel like you've tried everything, just unplug the Cactus Micro, wait a few minutes, and just try again.
+If something isn't working and you feel like you've tried everything, unplug the Cactus Micro, wait a few minutes, and just try again.
 
-As I mentioned before, if your board gets bricked during the debugging process, just try to upload a blank sketch, and while it is uploading rapidly press the reset button next to the micro USB port twice. If the sketch doesn't successfully upload after the first try, just try again!
+As I mentioned before, if your board gets bricked during the debugging process, try to upload a blank sketch, and while it is uploading rapidly press the reset button next to the micro USB port twice. If the sketch doesn't successfully upload after the first try, just try again!
 
 You'll notice a recurring theme for troubleshooting - just try again!
 
