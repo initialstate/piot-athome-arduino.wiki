@@ -12,6 +12,6 @@ Also check to make sure that:
 
 5. If nothing seems to work but you're still seeing networks listed when you run ```AT+CWLAP``` it might be your network. Make sure that it's set to WPA/WPA2.
 
-There is a fantastic PDF on these commands with the ESP8266 in particular [here](http://rancidbacon.com/files/kiwicon8/ESP8266_WiFi_Module_Quick_Start_Guide_v_1.0.4.pdf).
+There is a fantastic PDF on these commands with the ESP8266 in particular [here](http://rancidbacon.com/files/kiwicon8/ESP8266_WiFi_Module_Quick_Start_Guide_v_1.0.4.pdf). Don't pay attention to anything before page 5.
 
 [<< Part 4: Troubleshooting the Connection](Part-4.-Troubleshooting-the-Connection) - [Part 4: Hub Connection >>](Part-4.-Hub-Connection)
