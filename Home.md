@@ -3,6 +3,8 @@
 
 #Introduction
 
+![](http://blog.initialstate.com/wp-content/uploads/2015/11/IMG_9771-e1448396052245.jpg)
+
 We recently wrote up [how you can turn your Raspberry Pi (or any other similar board) into a Smart Home Hub](https://github.com/InitialState/node-hub/wiki) for all of your little internet-connected devices that can't handle TLS encryption.
 
 Why not just use the Pi to read from all those sensors? Well, a Pi is a base price of $35, a WiFi dongle will cost you another $10, and honestly being the size of a business card is still kinda big to find a place for in your house. We also happen to be in the middle of an incredible technological revolution that's popping out cheap WiFi boards faster than they can arrive in your mailbox.
