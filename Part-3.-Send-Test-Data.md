@@ -7,7 +7,7 @@ I just called the sketch "little" but it's actually quite long. We're doing a lo
 The sketch is called [Hub_Test.ino](https://github.com/InitialState/piot-athome-arduino/blob/master/HubTest.ino) in this repository.
 
 There are some parts of the sketch _that you need to edit_:
-* Under the section labeled "Initial State Streamer", add your hub's IP address on line 13.
+* Under the section labeled "Initial State Streamer", add your hub's IP address on line 13. Make sure that the port on line 15 matches the one your hub is serving on.
 * Under the section labeled "WiFi Settings", add your network's name and password on lines 37 and 39
 
 Make sure that you're connected to the right Port in the IDE, then upload the sketch.
