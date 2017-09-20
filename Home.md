@@ -1,7 +1,7 @@
-#Adding an Arduino (Cactus Micro) to your Smart Home Network
+# Adding an Arduino (Cactus Micro) to your Smart Home Network
 ---
 
-#Introduction
+# Introduction
 
 ![](http://blog.initialstate.com/wp-content/uploads/2015/11/IMG_9771-e1448396052245.jpg)
 
