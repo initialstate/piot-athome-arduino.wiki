@@ -1,4 +1,4 @@
-###Step 1: Wire up the sensor
+### Step 1: Wire up the sensor
 
 If you're following along with a DHT22 sensor, here's a way you can wire it up to the Cactus Micro to read from it:
 <p align="center"><img src="https://cloud.githubusercontent.com/assets/10930201/11281923/6e13d66a-8ec2-11e5-8b17-5ecbafd9ffce.png" width="400"></p>
@@ -7,7 +7,7 @@ If you're following along with a DHT22 sensor, here's a way you can wire it up t
 * Connect the sensor’s **-** port to the Arduino’s **GND**
 * Connect the sensor’s **OUT** to the Arduino’s **7** (any digital port will do, but this is the one I reference in the sketch)
 
-###Step 2: Run the sketch to read from it
+### Step 2: Run the sketch to read from it
 
 * The sketch is called [CMTempTest.ino](https://github.com/InitialState/piot-athome-arduino/blob/master/CMTempTest.ino) in this repository. Copy it into a new sketch window.
 * Make sure that the selected Board and Port reads “LilyPad Arduino USB on /dev/tty.usbmodem****”
