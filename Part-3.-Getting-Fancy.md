@@ -1,6 +1,6 @@
 The most fun part of any project is actually making it yours. So let's go through how you can edit the sketches we ran to stream what you want!
 
-###Send multiple device readings to the same bucket
+### Send multiple device readings to the same bucket
 
 This code is found in the vicinity of lines 22-30 under the “Initial State Streamer” section:
 
@@ -12,7 +12,7 @@ So something like “Living_Room” would be perfect for all of the sensors in y
 
 > Just remember that the bucket key and signal names can't contain spaces!
 
-###Change how many signals you're sending
+### Change how many signals you're sending
 
 This code is found around lines 33-43 under the “Event Signal Settings” section:
 
@@ -20,7 +20,7 @@ This code is found around lines 33-43 under the “Event Signal Settings” sect
 
 If you want to, say, send only Temperature and Humidity, and not Heat Index, you would need to change this number to 2. Same goes for adding more signals.
 
-###Change the name of your signals
+### Change the name of your signals
 
 This code is found around lines 33-43 under the “Event Signal Settings” section:
 
@@ -30,7 +30,7 @@ This is where you can change your signalName to something like “Kitchen_Temp�
 
 _The order of names matters_ - they correspond to what number of the signalData array you are assigning your sensor reading. More on that below.
 
-###Change the data you're sending
+### Change the data you're sending
 
 This code is found around lines 161-187 under the “Read from the sensor” section:
 
