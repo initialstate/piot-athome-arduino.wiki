@@ -3,14 +3,14 @@ The language we use to program Arduino is also different than the Pi - On the Pi
 
 Communicating with your Arduino is mostly done through the Arduino IDE and the USB-to-Micro-USB cable. This is how we upload sketches to the board that execute every time the board is powered on. Once a sketch is uploaded, you can unplug the Arduino and plug it into another power source to automatically start running the last uploaded sketch.
 
-###Step 1: Download and Install the IDE
+### Step 1: Download and Install the IDE
 <img width="936" alt="screen shot 2015-10-22 at 12 59 25 pm" src="https://cloud.githubusercontent.com/assets/10930201/11280381/6d6eb0ce-8ebb-11e5-8314-a1e293d603b2.png">
 
 Visit the [Arduino Software page](https://www.arduino.cc/en/main/software) and find your computer type in the list to the right of the current version of the IDE that is available. Download the zip file and unzip it to install.
 
 Double click on the Arduino IDE icon to get started!
 
-###Step 2: Install the DHT library (Optional)
+### Step 2: Install the DHT library (Optional)
 If you're following along with the Temperature/humidity sensor listed under "Equipment", then you'll want to install this library to make reading from it much easier.
 
 This library is called "DHT-Sensor-Library". [Go here and download the zip](https://github.com/adafruit/DHT-sensor-library) by clicking the button in the bottom of the right column. Then go back to the IDE and select _Sketch_ -> _Include Library_ -> _Add .ZIP Library..._.
@@ -19,7 +19,7 @@ This library is called "DHT-Sensor-Library". [Go here and download the zip](http
 
 Select the zip file you just downloaded and then click "Choose". All done!
 
-###Step 3: Plug in the Cactus Micro
+### Step 3: Plug in the Cactus Micro
 The Arduino can be both powered and programmed from its microUSB port. The USB cable you plug between it and your computer is also referred to as a “Serial” cable, so when you connect your Arduino to your computer it is called a “Serial” connection.
 
 Connect the Cactus Micro to your computer's USB port and open the Arduino IDE we just installed. Select _Tools_ -> _Board:_ -> _LilyPad Arduino USB_ (the Cactus Micro is functionally the same as the LilyPad).
